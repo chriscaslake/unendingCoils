@@ -1,0 +1,35 @@
+html{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #FAFAFA;
+}
+nav {
+    padding: 0em 5em 0em 5em
+}
+.center{
+    display: flex;
+    gap: .5em;
+    justify-content: center;
+    border-bottom: .1em solid black;
+    padding: 1em 0em 1em 0em;
+    list-style: none;
+}
+.center a {
+    text-decoration-line: none;
+    color: brown
+}
+.center a:hover {
+    font-size: 1.05em;
+    color: goldenrod
+}
+/* main */
+main > img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+main{
+    margin: 0em 0em 0em 5em;
+}
+main li {
+    padding: .2em
+}
