@@ -33,11 +33,7 @@ main{
 main li {
     padding: .2em
 }
-.qmt{
-    display: flex;
-    justify-content: space-between;
-}
-.bft{
-    display: flex;
-    justify-content: space-between;
+.container {
+    width: fit-content;
+    margin-inline: auto;
 }
